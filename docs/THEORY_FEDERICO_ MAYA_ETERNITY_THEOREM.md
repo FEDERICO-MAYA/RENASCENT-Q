@@ -1,3 +1,11 @@
+> **Estado actual (4 dic 2026) / Current status (4 Dec 2026):** este repositorio conserva material histórico y **queda superado** por las ediciones vigentes. No lo tomes como el estado actual de la teoría, de los axiomas ni del programa de investigación.
+>
+> Current editions, DOIs and Lean status: [`CURRENT_STATUS.md`](CURRENT_STATUS.md) · machine-readable: [`latest.json`](latest.json) · website: https://federicomaya.com/publications.html
+>
+> The Riemann Hypothesis is not proved in this repository; it remains an external premise [P]. Lean verifies the algebraic book; it does not prove the physical hypotheses, the form-identification bridge, or the Riemann Hypothesis.
+>
+---
+
 # The Federico Maya Eternity Theorem: Theoretical Foundation
 
 The **Federico Maya Eternity Theorem** serves as the axiomatic cornerstone of the **RENASCENT-Q** framework. It formalizes the critical line $Re(s) = 1/2$ of the Riemann Zeta Function as the fundamental **zero-entropy ground state** for informational flow in logical systems.
