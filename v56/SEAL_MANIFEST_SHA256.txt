@@ -1,0 +1,27 @@
+# SEAL MANIFEST SHA-256 - RENASCENT-Q Theory v.56 Zenodo archive (Federico Maya, ORCID 0009-0002-3837-7543) - 20 December 2026
+# Cleaned Lean release (legacy v.55 terminology renamed).
+# Format: <sha256>  <relative path>. Lines starting with # are comments. Verify with: python3 VERIFY_PACKAGE.py
+#
+5012fd61f43205e8514c510a3b50408bb5cb6f536a0a675da697a760fa181c2d  Lean4_Module12/RENASCENT_Q_v56_Lean4_12Modules_264Thms_ZeroAxiom_CLEAN.tar.gz
+0609ef407c67f2af1d8ec8af98af88619a2c86c017b31495c057dfc8020905cd  Lean4_Module12/RenascentQv56MasterCore.lean
+9efefdf068cd412186032fbbe72b0df1e6f1b647d5e8483162593afaeff65685  Lean4_Module12/SHA256SUMS_RENASCENT_Q_v56_Lean4_12Modules.txt
+60ab901cc44fd54b367e36d1a761b0f0c9bc7ef28b88a44f4c5a58d50c6729d4  RENASCENT_Q_v56_Zenodo_Manuscript.pdf
+a84af34cde3c242d32d3dac107a19e68556002ae2c579b6e5416d52c80b5b7fb  RENASCENT_Q_v56_Zenodo_Manuscript.tex
+742b8e05cb1cfbec48591ddfa4bebdcb86c33d1ad78b0f19e189dc3e85b460c2  RENASCENT_Q_v56_Zenodo_Metadata.json
+c57eca3359bcb1c5f796bb4667a9b448fbbf874a744a8f830f16749b8586327d  RQ56_1/RENASCENT_Q_v56_RQ56_1_BilateralViability_CERT.json
+25b9ff4a3184d2d262c26dcfb36d8c98a9b72b56781b3f8b3e7930c3fd2fb521  RQ56_1/SHA256SUMS_RENASCENT_Q_v56_RQ56_1.txt
+a4eb023f74be6e5c3b705740fb132ff61558bd76e1d3155c8e738508bdcd720c  RQ56_2/RENASCENT_Q_v56_RQ56_2_BilateralWalls_CERT.json
+586dfef79b4361df6be4466355f286f15c3bf9420a444986cd4b78aac7a7571b  RQ56_2/SHA256SUMS_RENASCENT_Q_v56_RQ56_2.txt
+9167d7e727c24364d7c0dcfeec9d1dc250e5395f9dc4e4f932f3565414ce8300  RQ56_3/RENASCENT_Q_v56_RQ56_3_HarmonicFractalUnison_CERT.json
+1f7a1c68ed92b3b030c99fdebd6139740a23e27e6cf5b46137e182d679ee450c  RQ56_3/SHA256SUMS_RENASCENT_Q_v56_RQ56_3.txt
+8bea216b93a48ce9e719b3b4e193e6e112376127627e051d789925a194118da1  RQ56_4_local_reproduction/RENASCENT_Q_v56_RQ56_4_QuantumSensingUnison_CERT.json
+54a16af1d6e13b2b4030d87dbaf52f8b29997dc765c3ffdcc3776ede11dc6fbe  RQ56_4_local_reproduction/SHA256SUMS_RQ56_4.txt
+7d7f664afa09088280a2b49b7683a5bf94cb36ae04186f7cfce1de8adf1e9d06  VERIFY_PACKAGE.py
+244fa1c22c4db243460589e4fd84002446b2b8a67b482fddd9ee21417413795a  public_ledger/PUBLIC_LEDGER_EXCERPT_FM-PUB-000888_000894.txt
+#
+# Provenance notes:
+#   RQ56_4_local_reproduction/RENASCENT_Q_v56_RQ56_4_QuantumSensingUnison_CERT.json: LOCAL REPRODUCTION of the Colab notebook RQ56-4 cell (deterministic re-run); original Colab certificate SHA-256 37e1d184b31496ae4a9f597ec9cafa66339757b984a38188f62fa5e2393efc5e
+#   Lean4_Module12/RENASCENT_Q_v56_Lean4_12Modules_264Thms_ZeroAxiom_CLEAN.tar.gz: CLEANED 12-module Lean 4 release: legacy v.55 terminology renamed in RenascentQContinuityCore.lean and StieltjesAsymptoticsCore.lean (mismatch-load identifiers/wording, Reboot, hierarchy/sequence); clean lake build 0 errors; 264/264 public theorems at 0 axioms; original Colab-staged tarball SHA-256 e0ab1b2d239356a5f0d4a0ebcee520fa9330353632392eabbe6c6bc52eacf389
+#   Lean4_Module12/RenascentQv56MasterCore.lean: Module 12 recovered from the author notebook; unchanged; matches sealed SHA-256
+#   RQ56_1..RQ56_3: sealed certificates and SHA256SUMS as stored by the author (public ledger FM-PUB-000889..FM-PUB-000894).
+#   public_ledger: excerpt of the append-only public ledger, FM-PUB-000888..FM-PUB-000894.
